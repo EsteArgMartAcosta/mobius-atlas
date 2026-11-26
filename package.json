@@ -1,0 +1,10 @@
+{
+  "name": "mobius-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An interactive geometry lab for Möbius registration and cMCF.",
+  "scripts": {
+    "check:math": "node check-math.mjs"
+  }
+}
